@@ -1,0 +1,35 @@
+2026-02-19 22:38:14 - trading_bot - ERROR - Failed to initialize client: Missing Binance API credentials. Set BINANCE_API_KEY and BINANCE_API_SECRET environment variables.
+2026-02-19 22:40:38 - trading_bot - ERROR - Failed to initialize client: Missing Binance API credentials. Set BINANCE_API_KEY and BINANCE_API_SECRET environment variables.
+2026-02-19 22:53:03 - trading_bot - INFO - Binance client initialized
+2026-02-19 22:53:03 - trading_bot - INFO - Placing MARKET order: BUY 0.001 BTCUSDT @ market price
+2026-02-19 22:53:03 - trading_bot - DEBUG - Making POST request to https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771521783313&signature=89b5a54e90ecb1aeed65f1b42dbdd817171e59a1c410b7c80cbf43bbf60650d5
+2026-02-19 22:53:04 - trading_bot - DEBUG - Response status: 401
+2026-02-19 22:53:04 - trading_bot - ERROR - HTTP error for /fapi/v1/order: 401 - {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-02-19 22:53:04 - trading_bot - ERROR - Failed to place order: HTTP error for /fapi/v1/order: 401 - {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-02-19 23:18:21 - trading_bot - INFO - Binance client initialized
+2026-02-19 23:18:21 - trading_bot - INFO - Placing MARKET order: BUY 0.001 BTCUSDT @ market price
+2026-02-19 23:18:21 - trading_bot - DEBUG - Making POST request to https://demo.binance.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1771523301572&signature=b4c1bb5a6df16d69f6456309c0127bc3630f269e5c908352690105f8ce7d4b5a
+2026-02-19 23:18:22 - trading_bot - DEBUG - Response status: 200
+2026-02-19 23:18:23 - trading_bot - ERROR - Invalid JSON response: Expecting value: line 1 column 1 (char 0)
+2026-02-19 23:18:23 - trading_bot - ERROR - Failed to place order: Invalid JSON response: Expecting value: line 1 column 1 (char 0)
+2026-02-19 23:58:32 - trading_bot - INFO - Binance client initialized
+2026-02-20 00:03:21 - trading_bot - INFO - Binance client initialized
+2026-02-20 00:03:21 - trading_bot - ERROR - Validation error: Quantity must be a non-empty string
+2026-02-20 00:08:39 - trading_bot - INFO - Binance client initialized
+2026-02-20 00:08:39 - trading_bot - INFO - Placing LIMIT order: BUY 5 BTCUSDT @ 5000
+2026-02-20 00:08:39 - trading_bot - DEBUG - Making POST request to https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=LIMIT&quantity=5&timeInForce=GTC&price=5000&timestamp=1771526319028&signature=2e490f8135ea40e933bd2189ca2e46238b962f043ce5dc968204af75176e79fa
+2026-02-20 00:08:40 - trading_bot - DEBUG - Response status: 401
+2026-02-20 00:08:40 - trading_bot - ERROR - HTTP error for /fapi/v1/order: 401 - {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-02-20 00:08:40 - trading_bot - ERROR - Failed to place order: HTTP error for /fapi/v1/order: 401 - {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-02-20 00:15:49 - trading_bot - INFO - Binance client initialized
+2026-02-20 00:15:49 - trading_bot - INFO - Placing MARKET order: SELL 7 BTCUSDT @ market price
+2026-02-20 00:15:49 - trading_bot - DEBUG - Making POST request to https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=SELL&type=MARKET&quantity=7&timestamp=1771526749961&signature=55ce093796fe0ed33c224042e8d31f9b71e664cb106f3bde1b4b5d6ac2d400d1
+2026-02-20 00:15:51 - trading_bot - DEBUG - Response status: 401
+2026-02-20 00:15:51 - trading_bot - ERROR - HTTP error for /fapi/v1/order: 401 - {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-02-20 00:15:51 - trading_bot - ERROR - Failed to place order: HTTP error for /fapi/v1/order: 401 - {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-02-20 11:57:47 - trading_bot - INFO - Binance client initialized
+2026-02-20 11:57:47 - trading_bot - INFO - Placing LIMIT order: SELL 8 BTCUSDT @ 9000
+2026-02-20 11:57:47 - trading_bot - DEBUG - Making POST request to https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=8&timeInForce=GTC&price=9000&timestamp=1771568867116&signature=ea1a349e2f7273cebfe931f5f06d7ce45d6e65bfd869c147abc75a852ba71ac3
+2026-02-20 11:57:48 - trading_bot - DEBUG - Response status: 401
+2026-02-20 11:57:48 - trading_bot - ERROR - HTTP error for /fapi/v1/order: 401 - {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-02-20 11:57:48 - trading_bot - ERROR - Failed to place order: HTTP error for /fapi/v1/order: 401 - {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
